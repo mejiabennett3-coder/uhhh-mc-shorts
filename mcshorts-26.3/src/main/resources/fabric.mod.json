@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "mcshorts",
+  "version": "1.0.0",
+  "name": "MC Shorts",
+  "description": "A movable mini YouTube window.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.example.mcshorts.McShorts"] },
+  "depends": { "minecraft": "26.3", "fabricloader": ">=0.19.5", "fabric-api": "*", "rinku": "*" }
+}
